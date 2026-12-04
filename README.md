@@ -220,6 +220,7 @@ I tried them to categorize and give them a structure.
 
 
 ### Others
+* [BestJSON](https://bestjson.com/) - Free browser JSON formatter, validator, repair preview and structural diff; input stays local.
 * [Slides](https://slides.com/) - Presentation tool
 * [DevNullSmtp](http://www.aboutmyip.com/AboutMyXApp/DevNullSmtp.jsp) - Devnull SMTP server - a dummy email server for testing purposes
 * [regex101](https://regex101.com) - Regex Service
